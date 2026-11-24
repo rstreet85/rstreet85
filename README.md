@@ -1,24 +1,24 @@
 # Robert H. Streetman
 
-Software Engineer focused on backend development, application integration, and scientific computing.
+Software engineer focused on backend development, API integration, and scientific computing.
 
-My background includes Java and Python development, REST and SOAP web services, database integration, scientific modeling applications, and data processing. I'm particularly interested in building reliable software that connects applications, services, data sources, and scientific models.
+My professional experience includes developing Java applications and REST services, integrating external APIs and geospatial data, and connecting legacy scientific software with Java. I've also worked with Python automation, enterprise REST/SOAP integrations, relational databases, and scientific modeling applications.
+
+I'm currently expanding my work in Python-based information retrieval and applied AI, with an interest in software for scientific, environmental, and space-related applications.
 
 ## Technical Focus
 
-- Backend development and API integration
-- Python and Java application development
-- REST and SOAP web services
-- Database integration and data processing
-- Scientific computing and computational modeling
-- Information retrieval and applied AI/ML
-- Space and ground systems software
+- **Backend Development:** Java, Python, REST APIs, SOAP, Flask
+- **Application Integration:** API integration, JSON, XML, external services
+- **Databases and Data:** SQL, PostgreSQL, PostGIS, SQLite, Oracle, ETL
+- **Scientific Computing:** Scientific modeling, environmental data, geospatial processing
+- **Information Retrieval and AI:** BM25, RAG pipelines, retrieval evaluation, k-means clustering
 
 ## Selected Projects
 
 ### [NASA NTRS Document Retrieval Pipeline](https://github.com/rstreet85/nasa-ntrs-rag)
 
-Python-based document ingestion and retrieval pipeline using publications from NASA's Technical Reports Server. Includes PDF text extraction, document chunking, SQLite metadata tracking, BM25 lexical retrieval, and retrieval evaluation.
+Python-based document ingestion and retrieval pipeline using publications from NASA's Technical Reports Server. Implements API-based document retrieval, download-status tracking with SQLite, PDF text extraction, page-level chunking, BM25 lexical retrieval, and Recall@k evaluation.
 
 **Technologies:** Python, httpx, SQLite, PyMuPDF4LLM, bm25s, pytest
 
@@ -45,7 +45,8 @@ A collection of Java implementations exploring machine learning, image processin
 
 ## Education
 
-M.S. Computer Systems Technology
+M.S., Computer Systems and Technology – Louisiana State University in Shreveport
+B.A., English Literature (minor in German) – Louisiana State University
 
 ## Contact
 
