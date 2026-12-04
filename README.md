@@ -49,6 +49,7 @@ M.S., Computer Systems and Technology – Louisiana State University in Shrevepo
 B.A., English Literature (minor in German) – Louisiana State University
 
 ## Contact
+[Blog](https://hashnode.com/@robstreetman)  
+[LinkedIn](https://www.linkedin.com/in/robertstreetman)  
+Email: <robert@streetmansoftware.com>  
 
-[LinkedIn](https://www.linkedin.com/in/robertstreetman)
-<robert@streetmansoftware.com>
