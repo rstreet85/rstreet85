@@ -51,3 +51,4 @@ B.A., English Literature (minor in German) – Louisiana State University
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/robertstreetman)
+<robert@streetmansoftware.com>
