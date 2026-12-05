@@ -22,12 +22,6 @@ Python-based document ingestion and retrieval pipeline using publications from N
 
 **Technologies:** Python, httpx, SQLite, PyMuPDF4LLM, bm25s, pytest
 
-### [Pyle - Vehicle Maintenance Tracker](https://github.com/rstreet85/Pyle)
-
-Python/Flask web application for tracking vehicle maintenance and scheduling recurring service.
-
-**Technologies:** Python, Flask
-
 ### Java Machine Learning and Computer Vision Projects
 
 A collection of Java implementations exploring machine learning, image processing, and digital image analysis.
