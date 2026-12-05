@@ -39,7 +39,7 @@ A collection of Java implementations exploring machine learning, image processin
 
 ## Education
 
-M.S., Computer Systems and Technology – Louisiana State University in Shreveport
+M.S., Computer Systems and Technology – Louisiana State University in Shreveport  
 B.A., English Literature (minor in German) – Louisiana State University
 
 ## Contact
