@@ -31,7 +31,7 @@ A collection of Java implementations exploring machine learning, image processin
 - [Bolton - Human Skin Segmentation](https://github.com/rstreet85/bolton): Rule-based, pixel-level image segmentation.
 - [ELA - Error Level Analysis](https://github.com/rstreet85/ELA): JPEG image analysis for identifying potential image manipulation.
 
-## Certifications
+## Current Certifications
 
 - AWS Certified AI Practitioner
 - AWS Certified Machine Learning Engineer – Associate
